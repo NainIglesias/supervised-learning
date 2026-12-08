@@ -7,6 +7,7 @@ python.uv_venv_auto = true   # activate .venv (created by uv sync) on cd
 
 [env]
 UV_PYTHON_DOWNLOADS = "never"   # use mise's Python, not a uv-managed one
+UV_PYTHON_PREFERENCE = "only-system"   # and ignore uv-managed Pythons already downloaded
 
 [tasks.install]
 description = "Install the project dependencies into .venv"
